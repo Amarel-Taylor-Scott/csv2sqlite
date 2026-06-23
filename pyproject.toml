@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "csv2sqlite"
+version = "0.1.0"
+description = "Load CSVs into SQLite with automatic column-type inference, then query them — pure stdlib, no dependencies."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Amarel Taylor Scott", email = "amarel.taylor.s@gmail.com" }]
+keywords = ["csv", "sqlite", "etl", "import", "data", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Database",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/Amarel-Taylor-Scott/csv2sqlite"
+Repository = "https://github.com/Amarel-Taylor-Scott/csv2sqlite"
+Issues = "https://github.com/Amarel-Taylor-Scott/csv2sqlite/issues"
+
+[project.scripts]
+csv2sqlite = "csv2sqlite.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[tool.setuptools]
+packages = ["csv2sqlite"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

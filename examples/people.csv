@@ -1,0 +1,5 @@
+id,name,score,city
+1,Alice,9.5,NYC
+2,Bob,8,LA
+3,Carol,,SF
+4,Dave,7.2,NYC

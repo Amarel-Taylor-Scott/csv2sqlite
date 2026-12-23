@@ -9,5 +9,5 @@ are sanitized, so file contents cannot inject SQL.
 
 ## Reporting
 
-Email **amarel.taylor.s@gmail.com** for any security concern rather than opening a
+Use [GitHub's private report form](https://github.com/Amarel-Taylor-Scott/csv2sqlite/security/advisories/new) for any security concern rather than opening a
 public issue.

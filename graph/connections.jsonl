@@ -1,0 +1,12 @@
+{"from": "github:Amarel-Taylor-Scott/csv2sqlite/README.md#how-type-inference-works", "to": "github:Amarel-Taylor-Scott/csv2sqlite", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/csv2sqlite/README.md#install", "to": "github:Amarel-Taylor-Scott/csv2sqlite", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/csv2sqlite/README.md#library", "to": "github:Amarel-Taylor-Scott/csv2sqlite", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/csv2sqlite/README.md#notes--limits", "to": "github:Amarel-Taylor-Scott/csv2sqlite", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/csv2sqlite/README.md#query", "to": "github:Amarel-Taylor-Scott/csv2sqlite", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/csv2sqlite/csv2sqlite", "to": "github:Amarel-Taylor-Scott/csv2sqlite", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/csv2sqlite/csv2sqlite/__init__.py", "to": "github:Amarel-Taylor-Scott/csv2sqlite", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/csv2sqlite/csv2sqlite/cli.py", "to": "github:Amarel-Taylor-Scott/csv2sqlite", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/csv2sqlite/csv2sqlite/loader.py", "to": "github:Amarel-Taylor-Scott/csv2sqlite", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/csv2sqlite/examples", "to": "github:Amarel-Taylor-Scott/csv2sqlite", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/csv2sqlite/examples/people.csv", "to": "github:Amarel-Taylor-Scott/csv2sqlite", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}
+{"from": "github:Amarel-Taylor-Scott/csv2sqlite/tests", "to": "github:Amarel-Taylor-Scott/csv2sqlite", "kind": "belongs_to", "strength": 100, "how": "its place in the repository"}

@@ -1,0 +1,30 @@
+# csv2sqlite
+
+> Load CSVs into SQLite with automatic column-type inference, then query them; pure stdlib, no dependencies. Load one or more CSV files into a SQLite database with automatic column-type inference, then run SQL against them, all from a small, dependency-free CLI.
+
+## Start here
+
+- [README](https://github.com/Amarel-Taylor-Scott/csv2sqlite/blob/main/README.md): what it is and how to use it
+
+## On the front page
+
+- [Install](https://github.com/Amarel-Taylor-Scott/csv2sqlite/blob/main/README.md#install): (Or just copy the csv2sqlite/ package, it has no dependencies.)
+- [Query](https://github.com/Amarel-Taylor-Scott/csv2sqlite/blob/main/README.md#query): Add --csv to emit machine-readable CSV instead of an aligned table:
+- [Library](https://github.com/Amarel-Taylor-Scott/csv2sqlite/blob/main/README.md#library): Public helpers: load_csv_to_db, create_and_load, run_query, read_csv, infer_type, ident, and the LoadResult dataclass.
+- [How type inference works](https://github.com/Amarel-Taylor-Scott/csv2sqlite/blob/main/README.md#how-type-inference-works): For each column, the non-empty cells are examined:
+- [Notes & limits](https://github.com/Amarel-Taylor-Scott/csv2sqlite/blob/main/README.md#notes--limits): Values are inserted with parameterized queries (executemany), so CSV content can't inject SQL.
+
+## Parts
+
+- [csv2sqlite/__init__.py](https://github.com/Amarel-Taylor-Scott/csv2sqlite/blob/main/csv2sqlite/__init__.py): csv2sqlite, load CSVs into SQLite with type inference (pure stdlib). File csv2sqlite/__init__.py.
+- [cli.py](https://github.com/Amarel-Taylor-Scott/csv2sqlite/blob/main/csv2sqlite/cli.py): csv2sqlite CLI, load CSVs into SQLite and query them. File csv2sqlite/cli.py.
+- [loader.py](https://github.com/Amarel-Taylor-Scott/csv2sqlite/blob/main/csv2sqlite/loader.py): Load CSV files into SQLite with inferred column types. Pure stdlib. File csv2sqlite/loader.py.
+
+## Data and settings
+
+- [people.csv](https://github.com/Amarel-Taylor-Scott/csv2sqlite/blob/main/examples/people.csv): Data file examples/people.csv of csv2sqlite. 4 rows. Columns: id, name, score, city.
+
+## As data
+
+- [graph/items.jsonl](https://github.com/Amarel-Taylor-Scott/csv2sqlite/blob/main/graph/items.jsonl): everything above, one JSON object a line
+- [graph/connections.jsonl](https://github.com/Amarel-Taylor-Scott/csv2sqlite/blob/main/graph/connections.jsonl): what belongs to what
